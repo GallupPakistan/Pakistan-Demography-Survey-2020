@@ -1,0 +1,20 @@
+﻿Variable_Name,Variable_Type,Variable_Lable
+HCODE,Numeric,Household Code
+ID_CODE,Numeric,ID CODE from roster for all ever married women aged 15-49 year
+AGE_AT_FIRST_MARRIAGE,Numeric,Age at first Marriage (In complete years)
+MONTHS_SINCE_FIRST_MARRIAGE,Numeric,Duration since first Marriage (In Months)
+YEAR_SINCE_FIRST_MARRIAGE,Numeric,Duration since first Marriage (In Years)
+GIVEN_LIVE_BIRTH,Numeric,Have you ever given live birth
+AGE_AT_FIRST_BRITH,Numeric,Age at the time of first birth(In complete years)
+BIRTH_AFTER_MARRIAGE_IN_MONTHS,Numeric,When first child born after first marriage (In complete months)
+BOYS_BORN_ALIVE,Numeric,How many Boys ever born alive
+GIRLS_BORN_ALIVE,Numeric,How many Girls ever born alive
+OTHER_BORN_ALIVE,Numeric,Others born alive
+BOYS_LIVING_WITH,Numeric,Of these children how many boys are presently living
+GIRLS_LIVING_WITH,Numeric,Of these children how many girls are presently living
+BOYS_LIVING_ELSE,Numeric,Of these children how many boys are presently living else where
+GIRLS_LIVING_ELSE,Numeric,Of these children how many girls are presently living else where
+DIED_AFTER_BIRTH,Numeric,"Have you ever given birth to any child who born alive but later died, even if they lived for few minutes or hours"
+BOYS_DIED,Numeric,How many boys are died
+GIRLS_DIED,Numeric,How many girls are died
+HAD_STILL_BIRHT,String,Have you ever had a still birth

@@ -1,0 +1,20 @@
+﻿Variable_Name,Variable_Type,Variable_Lable
+HCODE,Numeric,Household Code
+SR_NO,Numeric,Sr. No of babies born during last three years
+IS_MOTHER_MEMBER,Numeric,Is Mother usual member of this Household
+WOMEN_ID,Numeric,Id Code of Mother from roster
+GENDER,Numeric,Sex
+BIRTH_DAY,Numeric,Date of Birth (Day)
+BIRTH_MONTH_BI,Numeric,Date of Birth (Month)
+BIRTH_YEAR_BI,Numeric,Date of Birth (Year)
+BIRTH_NATURE,Numeric,Nature of Birth
+IF_MULTIPLE,Numeric,If multiple
+BIRTH_PLACE,Numeric,Place of Birth
+PERSON_ASSIS_DELIVERY,Numeric,Person assisted in delivery
+IS_ALIVE,Numeric,Is this Child still Alive
+BABY_ID,Numeric,ID Code of this bab
+DAYS_BABY_LIVED,Numeric,how long the child lived (No. of Days which he/she lived)
+MONTHS_BABY_LIVED,Numeric,how long the child lived (No. of Months which he/she lived)
+YEARS_BABY_LIVED,Numeric,how long the child lived (No. of Years which he/she lived)
+MONTHS_INTERVAL,Numeric,Interval (in months) between this and previous birth
+YEARS_INTERVAL,Numeric,Interval (in Years) between this and previous birth

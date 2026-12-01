@@ -1,0 +1,10 @@
+﻿Variable_Name,Variable_Type,Variable_Lable
+HCODE,Numeric,Household Code
+SR_NO,Numeric,Serial number
+REL_TO_HEAD,Numeric,Relationship of deceased to the head of household
+GENDER,Numeric,Sex of deceased
+AGE_AT_DEATH,Numeric,"Age at death in completed years (If  less than 1 , then  00)"
+DEATH_NATURE,Numeric,Nature of Death
+DEATH_CAUSE,Numeric,Code for cause of  Death
+DEATH_PLACE,Numeric,Place of Death
+DEATH_YEAR,Numeric,Year of Death
