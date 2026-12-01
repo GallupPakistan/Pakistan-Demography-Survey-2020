@@ -230,6 +230,8 @@ with tab1:
             hh_data = pd.DataFrame({"Persons": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10+"], "Urban": [1.3, 5.9, 9.1, 15.0, 19.1, 17.9, 12.9, 7.5, 4.2, 7.1], "Rural": [1.2, 6.2, 9.3, 13.4, 16.6, 16.2, 13.1, 9.2, 5.5, 9.4]})
             fig_hh = px.bar(hh_data.melt(id_vars="Persons", var_name="Region", value_name="Percentage"), x="Persons", y="Percentage", color="Region", barmode="group", text="Percentage", color_discrete_map={"Urban": "#1f77b4", "Rural": "#2ca02c"})
             fig_hh.update_traces(texttemplate='%{text:.1f}%', textposition='outside')
+            # Treat household sizes as categories so "10+" is drawn (otherwise 1-9 become numbers and 10+ is dropped)
+            fig_hh.update_xaxes(type="category", categoryorder="array", categoryarray=list(hh_data["Persons"]))
             st.plotly_chart(fig_hh, use_container_width=True)
             st.caption("PBS Table 3.17, % of households by size.")
         with r3_2:
